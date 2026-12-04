@@ -61,6 +61,7 @@ The nine files are the identity layer. Later steps of 6 Steps to 7 Figures add t
 | `Script/reps.md` | Step 3 · Your Script | the drills run, the score out of 35, the gap named, and the next rep |
 | `Database/plan.md` | Step 4 · Your Database | total names, callable names, the ponds and their counts, the five queries, and the contact standard in force |
 | `Team/accountability.md` | Step 5 · Your Team | who is asking, on what day, the weekly commitment, the seven answers, and the two numbers |
+| `Standard/review.md` | Step 6 · Your Standard | the four numbers, the commitment-to-execution gap, the five answers, the pattern, and the one change |
 
 Never edit a course file from this index. Open the file, and let the step that owns it do the writing.
 

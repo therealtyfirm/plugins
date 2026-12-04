@@ -75,7 +75,7 @@ The nine files are the identity layer. They belong to the Brand Kit, and the Bra
 | `brain.md` and files 01–08 | Brand Kit (`7f-setup`, `7f-session`) | Read only |
 | The `07-compliance.md` status line | The brokerage | Read only — and every plugin must check it before public output |
 | `Numbers/` | Step 1 · Your Numbers (`7f-goal`) | Read only |
-| `Machine/`, `Script/`, `Database/`, `Team/` | Steps 2–5, each by its own skill | Read only |
+| `Machine/`, `Script/`, `Database/`, `Team/`, `Standard/` | Steps 2–6, each by its own skill | Read only |
 | Any later course's subfolder | That course's plugin | Read only |
 | Anything a plugin did not create | Nobody | Hands off |
 
