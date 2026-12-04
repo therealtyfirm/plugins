@@ -26,10 +26,36 @@ Seven checks, in this order. Run all of them, even after one fails — a member 
 | 3 | **Drive reachable** | List the folder. If you cannot reach Drive at all, that is the result, not an error. |
 | 4 | **Index readable** | Read `brain.md`. Take `Schema`, `Status`, `Compliance` from the control block. |
 | 5 | **The nine files** | `01-identity` `02-client` `03-position` `04-voice` `05-visual` `06-assets` `07-compliance` `08-memory` plus `brain.md`. Match on prefix — names carry dates. Count how many exist. |
-| 6 | **Fill state** | For each of the nine, say `EMPTY`, `DRAFT` or `FILLED`. Empty means the template is untouched; filled means real content. Do not read all nine in full — sample the first lines. |
+| 6 | **Fill state** | For each of the nine, say `EMPTY`, `DRAFT` or `FILLED`. Judge from the body, never from the header — the rule is below the table. |
 | 7 | **Write and read back** | Create a file called `_doctor-test.md` containing one line: `doctor <today's date>`. Read it back. If the read returns the line, the round trip works. Then delete it. If you cannot delete, say so — it is harmless. |
 
 **Never run check 7 on a Brain you did not create.** If the folder is not theirs, stop at check 6.
+
+### The fill rule, exactly
+
+The first three lines of every file are identical in the template and in a finished file:
+
+```
+> **File 04 · Voice** · owner `brand-setup` · version 1.0 · updated [date]
+> **Read before:** ...
+> **Done when:** ...
+```
+
+**Never judge fill from those lines.** A doctor that samples them reports every finished Brain as empty, which is worse than not checking at all — the coach sends a finished member back to setup.
+
+Read from the first `#` heading onwards, and apply three tests in order:
+
+1. **Bare template items.** A line that is only a number and a full stop (`1.`), a bullet ending in a colon with nothing after it (`- **I sound like:**`), or the bracketed italic instruction (`*(Numbered, each one testable...)*`). Any of these still present means the file is not finished.
+2. **Specifics.** A filled file carries things a template cannot: proper nouns, dates, figures, a quoted sentence, a street name. No specifics means not filled, whatever else is in there.
+3. **Size.** A template is about 1.2 KB. Under 1.5 KB is suspect. Over 2.5 KB is almost certainly filled.
+
+Then:
+
+- **EMPTY** — bare items present and no specifics.
+- **DRAFT** — some sections carry real content, others are still bare.
+- **FILLED** — no bare items remain and the body carries specifics.
+
+Report the count as `empty:draft:filled`. Nine finished files read `0:0:9`. A freshly created Brain reads `9:0:0`.
 
 ## The card
 
