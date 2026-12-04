@@ -58,6 +58,9 @@ The nine files are the identity layer. Later steps of 6 Steps to 7 Figures add t
 | `Numbers/goal.md` | Step 1 · Your Numbers | the income goal, the plan that produces it, the ratios in force, the review log |
 | `Numbers/scoreboard.md` | Step 1 · Your Numbers | this week's targets, the four objects to create in their CRM, and the fallback table if they have none |
 | `Machine/stack.md` | Step 2 · Your Machine | the five jobs, the tool on each, what bills, the verdicts, and who to ask when it breaks |
+| `Script/reps.md` | Step 3 · Your Script | the drills run, the score out of 35, the gap named, and the next rep |
+| `Database/plan.md` | Step 4 · Your Database | total names, callable names, the ponds and their counts, the five queries, and the contact standard in force |
+| `Team/accountability.md` | Step 5 · Your Team | who is asking, on what day, the weekly commitment, the seven answers, and the two numbers |
 
 Never edit a course file from this index. Open the file, and let the step that owns it do the writing.
 

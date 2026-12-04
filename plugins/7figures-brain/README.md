@@ -4,7 +4,7 @@ Day One of **6 Steps to 7 Figures**, plus the Step 1 goal engine and the Step 2 
 
 ## Install
 
-1. Download `7figures-brain-0.2.2.zip`. Do not unzip it.
+1. Download `7figures-brain-0.5.0.zip`. Do not unzip it.
 2. In Claude: **Customize → Plugins → ＋ → Upload plugin**.
 3. Choose the zip, then turn the plugin **on**.
 4. Open a new chat and type: **set up my 7 figures brain**
@@ -22,6 +22,7 @@ Day One of **6 Steps to 7 Figures**, plus the Step 1 goal engine and the Step 2 
 | `7f-audit` | Audits their tools against the five jobs and returns a stack they can describe |
 | `7f-reps` | Runs a script drill, plays the lead, refuses to coach mid-rep, then grades it out of 35 |
 | `7f-list` | Turns their contacts into seven names before eight in the morning — counts and rules, never names |
+| `7f-team` | Runs the weekly accountability ritual: the declaration, the seven questions, the record, the daily check |
 | `7f-doctor` | Reads the brain and returns one card: version, folder, files, fill state, round trip |
 
 ## The `7f-` prefix
@@ -33,13 +34,15 @@ Every skill carries it, and every other course carries its own. Two plugins inst
 - `brain-contract.md` — the rules every skill obeys: ownership, the course rule, status vocabulary, write protocol.
 - `how-we-speak.md` — how the plugin talks to a member. No file names, no paths, one question at a time.
 - `sync-protocol.md` — the brain lives in the member's Drive; the connector is create-only.
-- `templates/` — the nine blank identity files, the goal file, the scoreboard, the stack map, the database plan, and the workspace marker.
+- `templates/` — the nine blank identity files, the goal file, the scoreboard, the stack map, the database plan, the accountability ledger, and the workspace marker.
 
 ## Where a course writes
 
-The nine identity files belong to the Brand Kit. Later steps add their own files in their own subfolders — `Numbers/goal.md` and `Numbers/scoreboard.md` are Step 1's, `Machine/stack.md` is Step 2's, `Script/reps.md` is Step 3's, `Database/plan.md` is Step 4's, and nothing else writes them. A plugin that did not create a file never changes it.
+The nine identity files belong to the Brand Kit. Later steps add their own files in their own subfolders — `Numbers/goal.md` and `Numbers/scoreboard.md` are Step 1's, `Machine/stack.md` is Step 2's, `Script/reps.md` is Step 3's, `Database/plan.md` is Step 4's, `Team/accountability.md` is Step 5's, and nothing else writes them. A plugin that did not create a file never changes it.
 
 ## Version
+
+0.5.0 — `7f-team` added: the declaration and its three tests, the seven questions asked one at a time and in order, the refusal to accept the market as the answer to question four, the five-day audit held as five numbers, the circle, and `Team/accountability.md`. It reports two numbers and never a streak, because a streak rewards the safe answer. Eleven skills.
 
 0.4.0 — `7f-list` added: the five queries that produce seven names a day, the pond tests, the List of 100 as a tag, the export test, and `Database/plan.md`. The skill holds counts and rules only — it is the first skill explicitly forbidden from recording a contact name, phone number or email address.
 
