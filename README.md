@@ -15,7 +15,7 @@ You do not need to understand anything on this page. You need one line, which yo
 3. Click **Add marketplace** and paste:
 
    ```
-   github.com/therealtyfirm/7figures-brain
+   github.com/therealtyfirm/plugins
    ```
 
 4. The plugin **7 Figures Brain** appears. Click **Install**.
