@@ -1,0 +1,15 @@
+{
+  "name": "trf-7figures",
+  "description": "The Realty Firm's plugins for 6 Steps to 7 Figures",
+  "owner": {
+    "name": "The Realty Firm Inc. Brokerage",
+    "url": "https://therealtyfirm.com"
+  },
+  "plugins": [
+    {
+      "name": "7figures-brain",
+      "source": "./plugins/7figures-brain",
+      "description": "The Agent Brain for 6 Steps to 7 Figures: nine identity files in the member's own Drive, plus the goal, machine, script, database, team and standard engines."
+    }
+  ]
+}
