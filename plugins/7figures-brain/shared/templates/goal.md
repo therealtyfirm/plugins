@@ -60,6 +60,8 @@
 | Contacts per sale (cold) | 800 | programme default | — |
 | Buffer | 30% | programme default | — |
 
+**The market moves these ratios.** They assume a market where homes sell. In a buyer's market, where about one home in three sells, appointments-to-sale can fall to one in seven or worse. Name the market the plan was built in, and re-check the ratios when it turns.
+
 ## Review log
 
 | Date | Appointments since last review | Actual close rate | Change made |

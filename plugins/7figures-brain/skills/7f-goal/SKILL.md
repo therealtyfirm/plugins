@@ -68,7 +68,7 @@ Then two more lines that most plans leave out:
 - **The safe goal** — the goal × 1.30. Say why: "Thirty per cent is the buffer for the deals that fall through and the months that go quiet. A plan with no buffer is a plan that fails in a normal year."
 - **Cost per sale** — monthly lead spend × 12 ÷ sales. If it is higher than a fifth of the average commission, say so.
 
-**State every default as an assumption, not a law.** "I'm using one in five because that's the programme's working number. Once you've booked twenty appointments we'll replace it with yours."
+**State every default as an assumption, not a law.** "I'm using one in five because that's the programme's working number. Once you've booked twenty appointments we'll replace it with yours." Then name the market: these ratios assume a market where homes sell, and in a buyer's market — about one home in three selling — one in five is optimistic, so the plan needs more appointments, not more discipline.
 
 ## Step 4 — The three checks, before you agree to the plan
 
